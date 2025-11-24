@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IMCAppNet8", "IMCAppNet8\IMCAppNet8.csproj", "{2AE7EEE6-DA3C-463B-885C-E0DA13C04D0B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2AE7EEE6-DA3C-463B-885C-E0DA13C04D0B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2AE7EEE6-DA3C-463B-885C-E0DA13C04D0B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2AE7EEE6-DA3C-463B-885C-E0DA13C04D0B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2AE7EEE6-DA3C-463B-885C-E0DA13C04D0B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0B4718E1-B38E-4CA1-8531-1C15A50EEC05}
+	EndGlobalSection
+EndGlobal
